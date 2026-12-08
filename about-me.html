@@ -21,6 +21,104 @@
   <link href="assets/style.css?v=20261120-logo-projects" rel="stylesheet"/>
   <script defer="" src="assets/main.js?v=20261120-light">
   </script>
+  <style>
+
+  /* E-ACHE Lab: sidebar affiliations — editable directly in this HTML file. */
+  @media (min-width: 741px) {
+    .page-two-col .page-side {
+      position: sticky;
+      top: 20px;
+      align-self: start;
+      max-height: calc(100vh - 40px);
+      overflow-y: auto;
+      padding-right: 8px;
+    }
+    .page-two-col .page-side .side-panel { position: static; }
+  }
+  .side-affiliations {
+    margin: 28px 0 0 22px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line, #dfe5e0);
+  }
+  .side-affiliations-title {
+    color: var(--quiet, #697472);
+    line-height: 1.5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    margin: 0 0 17px;
+  }
+  .side-affiliations-category {
+    color: var(--dark-green, #274e45);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 17px 0 7px;
+  }
+  .side-affiliations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .side-affiliations-list li { margin: 0; padding: 0; }
+  /* Small affiliation icons align with the associated links. */
+  .side-affiliations-list a {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: var(--quiet, #5f6b69);
+    font-size: 13px;
+    line-height: 1.45;
+    text-decoration: none;
+    overflow-wrap: break-word;
+  }
+  .affiliation-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    border: 1px solid #e4e9e7;
+    border-radius: 7px;
+    background: #fff;
+  }
+  .affiliation-mark img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+  }
+  .affiliation-name {
+    flex: 1;
+    min-width: 0;
+    padding-top: 5px;
+    white-space: normal;
+  }
+  .affiliation-arrow {
+    padding-top: 5px;
+    white-space: nowrap;
+    color: #647d77;
+  }
+  .side-affiliations-list a:hover,
+  .side-affiliations-list a:focus-visible {
+    color: var(--dark-green, #274e45);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 740px) {
+    .side-affiliations {
+      margin: 22px 0 0;
+      padding-top: 18px;
+    }
+    .side-affiliations-list { gap: 7px; }
+    .side-affiliations-list a { font-size: 13px; }
+  }
+  </style>
  </head>
  <body>
   <a class="skip" href="#main">
@@ -110,14 +208,19 @@
        Assistant Professor of Atmospheric Chemistry &middot; Department of Chemistry, University of Crete
       </p>
       <p>
-       Dr. Dovrou is an Assistant Professor at the Division of Environmental & Analytical Chemistry at the Department of Chemistry at the University of Crete. She also holds an honorary visiting research affiliation with the University of Canberra's HEAL Global Research Centre in Australia.
+       I am an Assistant Professor at the Department of Chemistry at the University of Crete and hold an honorary visiting research affiliation with the University of Canberra's HEAL Global Research Centre in Australia.
       </p>
       <p>
-       Her reserach lies at the intersection of atmospheric chemistry and health effects. Her Group examines chemical mechanisms associated with indoor and outdoor environment as well as extreme events, their effects on air quality and human health, and reactions taking place within the human organism after exposure to atmospheric pollutants.
+       My research lies at the intersection of atmospheric chemistry and health effects. I examine chemical mechanisms associated with extreme events, their effects on air quality and human health, and reactions taking place within the human organism after exposure to atmospheric pollutants.
       </p>
       <p>
-       In addition, the Group also explores molecular pathways that contribute to sulfate and organosulfate formation in the troposphere, focusing on novel chemical pathways, and investigates the impact of environmental environments to athletic and cognitive performance. The Group conducts laboratory and modeling studies, as well as field measurements. Laboratiry measurement analysis, atmospheric observations, data analysis and numerical modeling are used to understand these processes.
+       My work also explores molecular pathways that contribute to sulfate and organosulfate formation in the troposphere. I use laboratory measurements, atmospheric observations, and numerical modeling to understand these processes.
       </p>
+      <p>
+       Before my appointment at the University of Crete, I worked with the Voulgarakis Group at the Technical University of Crete and Imperial College London, the Pandis Group at FORTH, the P&ouml;schl and Berkemeier groups at the Max Planck Institute for Chemistry, and the Keutsch Group at Harvard University.
+      </p>
+      <p>
+       My doctoral research investigated previously underrepresented pathways involving reactive organic carbon and the formation of particulate sulfate and carbonaceous material in the atmosphere.
       </p>
       <div class="bio-contact">
        <a href="mailto:edovrou@uoc.gr">
@@ -184,6 +287,41 @@
         <div>
          <h3>
           B.Sc. (Integrated Master) in Environmental Engineering
+         </h3>
+         <p class="timeline-sub">
+          Technical University of Crete &middot; School of Environmental Engineering &middot; Greece
+         </p>
+        </div>
+       </article>
+      </div>
+     </section>
+     <section class="content-section" id="summer-schools">
+      <div class="section-heading">
+       <h2>
+        Summer schools
+       </h2>
+      </div>
+      <div class="timeline">
+       <article class="timeline-row">
+        <div class="timeline-year">
+         2017
+        </div>
+        <div>
+         <h3>
+          PKU/Harvard Graduate Summer School
+         </h3>
+         <p class="timeline-sub">
+          Peking University &middot; School of Physics &middot; China
+         </p>
+        </div>
+       </article>
+       <article class="timeline-row">
+        <div class="timeline-year">
+         2017
+        </div>
+        <div>
+         <h3>
+          Sample Preparation Summer Course
          </h3>
          <p class="timeline-sub">
           Technical University of Crete &middot; School of Environmental Engineering &middot; Greece
@@ -345,6 +483,111 @@
          <p>
           Faculty mentors: Prof. Ulrich P&ouml;schl and Dr. Thomas Berkemeier. Project: Contributions of highly reactive atmospheric compounds to oxidative stress.
          </p>
+        </div>
+       </article>
+       <article class="timeline-row">
+        <div class="timeline-year">
+         2013&ndash;2016
+        </div>
+        <div>
+         <h3>
+          Undergraduate Researcher
+         </h3>
+         <p class="timeline-sub">
+          Aquatic Chemistry Laboratory &middot; Technical University of Crete &middot; Greece
+         </p>
+         <p>
+          Faculty mentor: Prof. Elia Psillakis. Project: Photolysis of aqueous fullerene C60 agglomerates in environmental waters.
+         </p>
+        </div>
+       </article>
+       <article class="timeline-row">
+        <div class="timeline-year">
+         2015
+        </div>
+        <div>
+         <h3>
+          Undergraduate Researcher
+         </h3>
+         <p class="timeline-sub">
+          Biomathematics Laboratory &middot; Technical University of Crete &middot; Greece
+         </p>
+         <p>
+          Faculty mentor: Prof. Daphne Manoussaki. Project: Mathematical modeling of angiogenesis.
+         </p>
+        </div>
+       </article>
+       <article class="timeline-row">
+        <div class="timeline-year">
+         2015
+        </div>
+        <div>
+         <h3>
+          Undergraduate Researcher
+         </h3>
+         <p class="timeline-sub">
+          Water Management and Coastal Engineering Laboratory &middot; Technical University of Crete &middot; Greece
+         </p>
+         <p>
+          Faculty mentor: Prof. Ioannis Tsanis. Project: RECARE &ndash; Prevention and restoration of soil degradation in Europe.
+         </p>
+        </div>
+       </article>
+      </div>
+     </section>
+     <section class="content-section" id="teaching">
+      <div class="section-heading">
+       <h2>
+        Teaching &amp; advising
+       </h2>
+      </div>
+      <h3 class="subheading">
+       Student advising and mentoring
+      </h3>
+      <ul class="simple-list">
+       <li>
+        Two FORTH Ph.D. students (2022&ndash;2024)
+       </li>
+       <li>
+        Elementary and undergraduate students through R.E.A.L. Science (2020&ndash;present)
+       </li>
+       <li>
+        Graduate and undergraduate students through Harvard Alumni for Climate and Environment (2020&ndash;2024)
+       </li>
+       <li>
+        Graduate and undergraduate students through Greek Women in STEM (2019&ndash;present)
+       </li>
+       <li>
+        One Max Planck Ph.D. student (2021&ndash;2022)
+       </li>
+       <li>
+        One Max Planck M.Sc. student (2020&ndash;2021)
+       </li>
+       <li>
+        One Harvard undergraduate student (2019&ndash;2020)
+       </li>
+      </ul>
+      <h3 class="subheading">
+       University teaching
+      </h3>
+      <p>
+       <strong>
+        Harvard University &ndash; Teaching Fellow, Atmospheric Chemistry (Spring 2018).
+       </strong>
+       Developed materials, led class discussions, graded coursework and examinations, and met students individually. Course enrollment: 38 undergraduate and two graduate students.
+      </p>
+      <p>
+       <strong>
+        Harvard University &ndash; Ph.D. Lecturer, Trademark Tours (Summer 2019).
+       </strong>
+       Lectures included &ldquo;STEM Lecture: How Technology Changes the World,&rdquo; &ldquo;How to Adjust in a New Culture,&rdquo; &ldquo;Creativity and Innovation Skills Development,&rdquo; and &ldquo;How to Apply to Top American Graduate Schools Like Harvard.&rdquo;
+      </p>
+      <p>
+       <strong>
+        Technical University of Crete &ndash; Tutor, TUC Tutoring (2013&ndash;2015).
+       </strong>
+       One-to-one tutoring in Ordinary Differential Equations, Aquatic Chemistry and Fluid Mechanics.
+      </p>
      </section>
      <section class="content-section" id="awards">
       <div class="section-heading">
@@ -554,6 +797,100 @@
        Publications &nearrow;
       </a>
      </div>
+
+     <!-- AFFILIATIONS & NETWORKS: Edit the names and links below as needed. -->
+     <section class="side-affiliations" aria-labelledby="external-affiliations-heading">
+      <h2 class="side-affiliations-title" id="external-affiliations-heading">Affiliations &amp; Networks</h2>
+
+      <h3 class="side-affiliations-category">Current</h3>
+      <ul class="side-affiliations-list">
+       <li>
+        <a href="https://healnetwork.au/people/eleni-dovrou/" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=healnetwork.au&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">HEAL Global Research Centre, University of Canberra</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://centreforwildfires.org/people/" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=centreforwildfires.org&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Leverhulme Centre for Wildfires</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://www.climate.tuc.gr/en/people" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=tuc.gr&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Technical University of Crete</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://www.greekwomeninstem.com/mentors/eleni-dovrou" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=greekwomeninstem.com&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Greek Women in STEM</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://realscience.gr/en/team/eleni-dovrou/" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=realscience.gr&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">R.E.A.L. Science</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+      </ul>
+
+      <h3 class="side-affiliations-category">Past</h3>
+      <ul class="side-affiliations-list">
+       <li>
+        <a href="https://www.keutschgroup.com/members" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=harvard.edu&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Harvard University — Keutsch Group</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://www.mpic.de/4519825/members" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=mpic.de&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Max Planck Institute for Chemistry</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://laqs.iceht.forth.gr/alumni/" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=forth.gr&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Foundation for Research and Technology – Hellas (FORTH)</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+       <li>
+        <a href="https://www.onassis.org/initiatives/onassis-communities/onassis-scholars-association/success-stories" target="_blank" rel="noopener noreferrer">
+         <span class="affiliation-mark" aria-hidden="true">
+          <img src="https://www.google.com/s2/favicons?domain=onassis.org&amp;sz=64" alt="" loading="lazy" width="25" height="25"/>
+         </span>
+         <span class="affiliation-name">Onassis Foundation</span>
+         <span class="affiliation-arrow" aria-hidden="true">↗</span>
+        </a>
+       </li>
+      </ul>
+     </section>
      <div class="side-contact">
       <div class="small-kicker">
        CONTACT
